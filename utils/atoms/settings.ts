@@ -552,6 +552,8 @@ export type Settings = {
   /** Android: stop decoding video while the screen is off or the app is hidden; audio plays on. */
   audioOnlyWhenScreenOff: boolean;
   // Gesture controls
+  /** Master switch: false turns off every player gesture below; a tap still toggles the controls. */
+  enablePlayerGestures: boolean;
   enableHorizontalSwipeSkip: boolean;
   enableLeftSideBrightnessSwipe: boolean;
   enableRightSideVolumeSwipe: boolean;
@@ -771,6 +773,7 @@ export const defaultValues: Settings = {
   mpvVoDriver: "gpu-next",
   audioOnlyWhenScreenOff: true,
   // Gesture controls
+  enablePlayerGestures: true,
   enableHorizontalSwipeSkip: true,
   enableLeftSideBrightnessSwipe: true,
   enableRightSideVolumeSwipe: true,
